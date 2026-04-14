@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Dialog</class>
+ <widget class="QDialog" name="Dialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>652</width>
+    <height>413</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Calculadora Arturo </string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QDialog {
+    background-color: #181818;
+    color: #e6e6e6;
+    font-family: Segoe UI, Arial;
+    font-size: 10pt;
+    border: 1px solid #2f2f2f;
+}
+
+/* Labels normales */
+QLabel {
+    color: #d6d6d6;
+}
+
+/* 🔥 LABEL CON NÚMEROS METÁLICOS */
+QLabel#metalNumber {
+    color: qlineargradient(
+        x1:0, y1:0,
+        x2:0, y2:1,
+        stop:0 #ffffff,
+        stop:0.25 #e0e0e0,
+        stop:0.5 #a8a8a8,
+        stop:0.75 #dcdcdc,
+        stop:1 #7a7a7a
+    );
+    font-size: 20pt;
+    font-weight: bold;
+    letter-spacing: 1px;
+    font-family: Consolas;
+}
+
+/* Inputs */
+QLineEdit {
+    background-color: #222222;
+    border: 1px solid #7a1f1f;
+    border-radius: 6px;
+    padding: 6px;
+    color: #ffffff;
+}
+
+QLineEdit:hover {
+    background-color: #2a2a2a;
+    border: 1px solid #a83232;
+}
+
+QLineEdit:focus {
+    background-color: #303030;
+    border: 1px solid #ff4d4d;
+}
+
+/* Botones base */
+QPushButton {
+    background-color: #2e1e1e;
+    color: #ffffff;
+    border: 1px solid #7a1f1f;
+    border-radius: 6px;
+    padding: 6px 12px;
+}
+
+/* Hover más rojo */
+QPushButton:hover {
+    background-color: #7a1f1f;
+    border: 1px solid #d94a4a;
+}
+
+/* Click */
+QPushButton:pressed {
+    background-color: #4a1515;
+}
+
+/* Botón principal */
+QPushButton#primaryButton {
+    background-color: #a83232;
+    border: 1px solid #ff4d4d;
+}
+
+QPushButton#primaryButton:hover {
+    background-color: #ff4d4d;
+}
+
+QPushButton#primaryButton:pressed {
+    background-color: #5a1a1a;
+}
+
+/* Deshabilitado */
+QPushButton:disabled {
+    background-color: #242424;
+    color: #777;
+    border: 1px solid #3a3a3a;
+}</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout_3">
+   <item>
+    <layout class="QVBoxLayout" name="verticalLayout_2">
+     <item>
+      <layout class="QGridLayout" name="gridLayout">
+       <item row="0" column="0">
+        <widget class="QLabel" name="label">
+         <property name="text">
+          <string>numero 1</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="1">
+        <widget class="QLineEdit" name="edit_numero1"/>
+       </item>
+       <item row="1" column="0">
+        <widget class="QLabel" name="label_2">
+         <property name="text">
+          <string>numero 2</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="1">
+        <widget class="QLineEdit" name="edit_numero2"/>
+       </item>
+      </layout>
+     </item>
+     <item>
+      <layout class="QVBoxLayout" name="verticalLayout">
+       <item>
+        <widget class="QPushButton" name="boton_sumar_2">
+         <property name="text">
+          <string>sumar</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="sumado">
+         <property name="font">
+          <font>
+           <family>RomanC</family>
+           <pointsize>48</pointsize>
+          </font>
+         </property>
+         <property name="text">
+          <string>0</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
